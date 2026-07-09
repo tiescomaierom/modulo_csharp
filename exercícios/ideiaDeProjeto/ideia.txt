@@ -1,4 +1,0 @@
-controle de estoque 
-calendário de agendamento de tarefas 
-mini game estilo RPG
-ola
